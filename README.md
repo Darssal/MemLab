@@ -42,8 +42,8 @@ DeerFlow 来自 [ByteDance / deer-flow](https://github.com/bytedance/deer-flow)�
 ## Research companion
 
 **Persistent Retrieval in Hierarchical Memory Systems for Long-Context Agents: A Controlled Evaluation**  
-Hushuang Shen*, Yuan Wang* · IEEE SMC 2026 · Accepted · *Equal contribution*
+Hushuang Shen*, Yuan Wang* · IEEE SMC 2026, pp. 3171–3176 (2026.10) · Published · *Equal contribution*
 
-[官方会议议程](https://conf.papercept.net/conferences/conferences/SMC26/program/SMC26_ContentListWeb_3.html#tua16_05) · [代码公开范围](docs/PUBLICATION_SCOPE.md) · [整理来源](docs/PROVENANCE.md)
+[DOI](https://doi.org/10.1109/SMC63593.2026.11788607) · [IEEE Xplore](https://ieeexplore.ieee.org/document/11788607/) · [官方会议议程](https://conf.papercept.net/conferences/conferences/SMC26/program/SMC26_ContentListWeb_3.html#tua16_05) · [代码公开范围](docs/PUBLICATION_SCOPE.md) · [整理来源](docs/PROVENANCE.md)
 
 论文通过固定执行栈比较记忆层配置；本仓库公开记忆策略、上下文组装与实验控制的精简工程代码。53 项离线测试验证对应代码行为，没有运行原论文评测、外部服务或在线模型，不应将测试通过视为论文结果已复现。
